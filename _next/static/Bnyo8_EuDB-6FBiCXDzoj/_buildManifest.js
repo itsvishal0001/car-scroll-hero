@@ -1,7 +1,12 @@
 self.__BUILD_MANIFEST = {
   "__rewrites": {
     "afterFiles": [],
-    "beforeFiles": [],
+    "beforeFiles": [
+      {
+        "source": "/car-scroll-hero//_next/:path+",
+        "destination": "/car-scroll-hero/_next/:path+"
+      }
+    ],
     "fallback": []
   },
   "sortedPages": [
